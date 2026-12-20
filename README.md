@@ -24,6 +24,14 @@ Close the old recorder before opening a new one. Unzip to a fresh folder and lau
 
 No Tapesake account. Your tapes stay on your device. Keep copies of the originals and only share recordings and artwork you have permission to share.
 
+## Pocket updates
+
+Already have Pocket? [Download the signed APK](https://github.com/SuperfluousG/Tapesake-Downloads/releases/latest/download/Tapesake-Pocket.apk) and choose **Update**. Keep the old app installed: uninstalling clears the drawer. Keep your original .c90 files too.
+
+From Android version 0.2.2, open **My tapes** and tap the cog at the bottom right. Adjust the clunks and clicks separately from your tape, mute the mechanism or turn motion off.
+
+**Check for updates** asks GitHub whether a newer Pocket is available. Launch checks are optional and off by default. Look for the orange light on the drawer label or beside the cog. You decide whether to download and install the APK. No tapes are sent and playback works offline.
+
 ## About this repository
 
 This is the public downloads shelf, not the development repository. The release includes checksums and [third-party notices](https://github.com/SuperfluousG/Tapesake-Downloads/releases/latest/download/THIRD-PARTY-NOTICES.txt). The automatically generated GitHub source archives contain the files on this shelf, not the player.
