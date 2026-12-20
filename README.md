@@ -10,6 +10,12 @@
 
 Pull out the drawer and pick a blank cassette. Press Record to capture your computer’s sound, including any alerts. Stop, rewind and listen back. Use **Title & inlay** to make the cover. **Wrap tape** saves a .c90 or, with **Include a player**, an HTML file that opens on a computer. The tape starts where you leave it.
 
+## Recorder updates
+
+From version 0.3.2, the Options cog has a separate mechanism volume, Check for updates, and an optional check when you launch Tapesake. The orange light means a newer Windows build is available. Checks ask GitHub for public release information. No tapes are uploaded. Nothing downloads, installs or restarts automatically.
+
+Close the old recorder before opening a new one. Unzip to a fresh folder and launch Tapesake.exe. Your drawer is stored separately. To update existing shortcuts, repeat the installation in Open .c90. Older versions without Options need one manual download from here.
+
 ## Listen
 
 - [Open the browser player](https://tapesake.gregg-bayes-brown.chatgpt.site/play/) and choose a .c90 from your device. Or [save the offline desktop player](https://github.com/SuperfluousG/Tapesake-Downloads/releases/latest/download/Tapesake-Browser.html).
