@@ -1,6 +1,6 @@
 # Tapesake
 
-**Make someone a mixtape.** Two sides. 45 minutes each. Choose carefully.
+**Make someone a mixtape.** Old school mixtapes for the modern era.
 
 [Try the player](https://tapesake.gregg-bayes-brown.chatgpt.site/) · [All downloads](https://github.com/SuperfluousG/Tapesake-Downloads/releases/latest)
 
@@ -10,9 +10,19 @@
 
 Pull out the drawer and pick a blank cassette. Press Record to capture your computer’s sound, including any alerts. Stop, rewind and listen back. Use **Title & inlay** to make the cover. **Wrap tape** saves a .c90 or, with **Include a player**, an HTML file that opens on a computer. The tape starts where you leave it.
 
+**Options → Player size** resizes the deck from 50% to 170%. **Default** returns it to 100%.
+
+## Take your tapes with you
+
+1. On Windows, open **Options → Tape library**. Choose a private **Local folder** or one synced by Google Drive for desktop, OneDrive or another storage app.
+2. Choose **Update library**. This puts playable .c90 copies of your recordings, received tapes and masters in a **Tapesake** folder. The originals stay on your PC. Keep this folder private.
+3. When your storage app finishes syncing, [open Tape library in Pocket](https://tapesake.gregg-bayes-brown.chatgpt.site/play/pocket/#library). Link that folder where supported, or choose the .c90 files. On iPhone, use Files and select new tapes again when you add more.
+
+For a linked folder, choose **Update library** on your PC, wait for sync, then tap **Refresh** in Pocket. **Link tapes** checks only the files you chose. Pocket keeps its own copies and listening positions. Disconnecting does not delete tapes.
+
 ## Give a tape
 
-On Windows 0.4.0, wind to the spot where you want them to start and choose **Wrap tape**. For an attachment, use **Copy note** and attach the file to your message.
+On Windows, wind to the spot where you want them to start and choose **Wrap tape**. For an attachment, use **Copy note** and attach the file to your message.
 
 For a big tape, pick a synced folder first in **Options → Giving tapes**. Google Drive for desktop, OneDrive and other sync clients handle the upload. After wrapping, use **Show in folder**, wait for sync and give the recipient access through your storage service. Paste a Google Drive, OneDrive, SharePoint, Dropbox or Box file link into **Cloud link** and copy the invitation. Send it privately.
 
@@ -30,10 +40,10 @@ From version 0.3.2, the Options cog has a separate mechanism volume, Check for u
 
 Close the old recorder before opening a new one. Unzip to a fresh folder and launch Tapesake.exe. Your drawer is stored separately. For the Windows cassette icon and double-click opening, use Open .c90 → Install in the new recorder. Older versions without Options need one manual download from here.
 
-## Listen
+## Other downloads and technical notes
 
 - [Open the browser player](https://tapesake.gregg-bayes-brown.chatgpt.site/play/) and choose a .c90 from your device. Or [save the offline desktop player](https://github.com/SuperfluousG/Tapesake-Downloads/releases/latest/download/Tapesake-Browser.html).
-- [Download Pocket for Android](https://github.com/SuperfluousG/Tapesake-Downloads/releases/latest/download/Tapesake-Pocket.apk). Open the signed APK in Files and install it. This preview is distributed outside Google Play. It requires Android 8 or newer and a recent WebView with WebGL 2. Tap **+ Add .c90** to keep a tape on the phone.
+- [Download Pocket for Android](https://github.com/SuperfluousG/Tapesake-Downloads/releases/latest/download/Tapesake-Pocket.apk). Open the signed APK in Files and install it. This preview is distributed outside Google Play. It requires Android 8 or newer and a recent WebView with WebGL 2. Tap **+ Add tape** to keep a tape on the phone.
 - Got a self-contained HTML tape from someone you trust? Save it and open it in a desktop browser. **Keep .c90** gives you the cassette for Pocket.
 
 No Tapesake account. Tapesake does not host your tapes. Keep copies of the originals and only share recordings and artwork you have permission to share.
